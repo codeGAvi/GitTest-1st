@@ -5,4 +5,5 @@ public  class Person{
    int height;
 
    String address;
+   String email;
 }
